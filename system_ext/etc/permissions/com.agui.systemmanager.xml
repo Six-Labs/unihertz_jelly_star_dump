@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+    
+<permissions>
+    <privapp-permissions package="com.agui.systemmanager">
+        <permission name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+        <permission name="android.permission.USER_ACTIVITY"/>
+    </privapp-permissions>
+</permissions>

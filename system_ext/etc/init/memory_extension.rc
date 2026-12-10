@@ -1,0 +1,3 @@
+on property:sys.boot_completed=1
+    # Top-level directory needs encryption action, eg mkdir /data/memory_extension <mode> <uid> <gid> encryption=Require
+    mkdir /data/memory_extension 0700 system system encryption=None

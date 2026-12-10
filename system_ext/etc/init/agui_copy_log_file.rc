@@ -1,0 +1,17 @@
+# [Fengjun][2026.06.12] Copy AEE/ANR logs to /sdcard/debuglogger
+# tkcore 由 init copy 以真实文件写入 SD 卡；aee_exp_vendor 仍用 symlink
+
+on property:sys.agui.copy_log_file=copy
+    mkdir /data/media/0/debuglogger 0770 system sdcard_rw
+    mkdir /data/vendor/agui_debuglogger 0770 root root
+    restorecon_recursive /data/vendor/agui_debuglogger
+    exec u:r:agui_copy_log_file_vendor:s0 root root -- /vendor/bin/AguiCopyLogFileVendor
+    rm /data/media/0/debuglogger/t6
+    rm /data/media/0/debuglogger/aee_exp_vendor
+    exec u:r:agui_copy_log_file:s0 system system log media_rw sdcard_rw shell -- /system_ext/bin/AguiCopyLogFile
+    rm /data/media/0/debuglogger/aee_exp_vendor
+    symlink /data/vendor/agui_debuglogger/aee_exp /data/media/0/debuglogger/aee_exp_vendor
+    mkdir /data/media/0/debuglogger/t6 0770 system sdcard_rw
+    copy /data/vendor/agui_debuglogger/t6/tkcore.log /data/media/0/debuglogger/t6/tkcore.log
+    chmod 0644 /data/media/0/debuglogger/t6/tkcore.log
+    setprop sys.agui.copy_log_file ""
