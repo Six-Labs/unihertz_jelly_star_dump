@@ -1,0 +1,14 @@
+# Jelly_Star-user 16 BP2A.250605.031.A3 V01.00.04 release-keys
+- manufacturer: unihertz
+- platform: common
+- codename: Jelly_Star
+- flavor: Jelly_Star-user
+- release: 16
+- id: BP2A.250605.031.A3
+- incremental: V01.00.04
+- tags: release-keys
+- fingerprint: Unihertz/Jelly_Star/Jelly_Star:16/BP2A.250605.031.A3/V01.00.04:user/release-keys
+- is_ab: true
+- brand: Unihertz
+- branch: Jelly_Star-user-16-BP2A.250605.031.A3-V01.00.04-release-keys
+- repo: unihertz_jelly_star_dump

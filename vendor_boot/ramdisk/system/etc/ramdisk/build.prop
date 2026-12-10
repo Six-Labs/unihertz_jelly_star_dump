@@ -1,0 +1,21 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.bootimage.brand=Unihertz
+ro.product.bootimage.device=Jelly_Star
+ro.product.bootimage.manufacturer=Unihertz
+ro.product.bootimage.model=Jelly Star
+ro.product.bootimage.name=Jelly_Star
+ro.bootimage.build.date=Thu Aug 20 09:48:39 CST 2026
+ro.bootimage.build.date.utc=1787190519
+ro.bootimage.build.fingerprint=Unihertz/Jelly_Star/Jelly_Star:16/BP2A.250605.031.A3/V01.00.04:user/release-keys
+ro.bootimage.build.id=BP2A.250605.031.A3
+ro.bootimage.build.tags=release-keys
+ro.bootimage.build.type=user
+ro.bootimage.build.version.incremental=V01.00.04
+ro.bootimage.build.version.release=16
+ro.bootimage.build.version.release_or_codename=16
+ro.bootimage.build.version.sdk=36
+ro.bootimage.build.version.sdk_full=36.0
+# end of file
