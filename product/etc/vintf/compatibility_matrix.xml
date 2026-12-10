@@ -1,0 +1,64 @@
+<!--
+    Input:
+        vendor/agold/build/mssi/device_framework_matrix.xml
+-->
+<compatibility-matrix version="9.0" type="framework">
+    <hal format="hidl">
+        <name>vendor.chipsailing.fingerprint</name>
+        <version>1.0</version>
+        <interface>
+            <name>IChipsailingFingerprint</name>
+            <instance>app</instance>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.fptool.fingerprint</name>
+        <version>1.0</version>
+        <version>2.0</version>
+        <interface>
+            <name>IFptoolFingerprint</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.mediatek.hardware.agolddaemon</name>
+        <version>1.0</version>
+        <interface>
+            <name>IAgoldDaemon</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.mediatek.hardware.agolddaemon</name>
+        <version>2</version>
+        <interface>
+            <name>IAgoldDaemon</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.mediatek.hardware.aguidevice</name>
+        <version>1.0</version>
+        <interface>
+            <name>IAguiDevice</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.sw.swfingerprint</name>
+        <version>1.0</version>
+        <interface>
+            <name>ISwfingerprint</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="hidl">
+        <name>vendor.tms.tmsnfc</name>
+        <version>1.0</version>
+        <interface>
+            <name>ITmsNfc</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+</compatibility-matrix>
